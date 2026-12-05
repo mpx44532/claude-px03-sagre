@@ -1,6 +1,6 @@
 {
   "meta": {
-    "scraped_at": "2026-12-04T02:54:59Z",
+    "scraped_at": "2026-12-05T10:18:53Z",
     "total": 20,
     "sources": [
       "scraper.sources.eventiesagre",
@@ -19,7 +19,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-01-01",
       "data_fine": "2026-01-01",
-      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi",
+      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21150970_Eventi+E+Sagre+Regione+Liguria.html",
       "immagine": "",
       "stato": "passato",
@@ -33,10 +33,10 @@
       "regione": "Liguria",
       "data_inizio": "2026-12-05",
       "data_fine": "2026-12-05",
-      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/202",
+      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divis",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21195575_Natale+A+Santo.html",
       "immagine": "",
-      "stato": "futuro",
+      "stato": "in corso",
       "fonte": "eventiesagre",
       "id": "natale-a-santo-eventi-vari-ed-2026-dal-05-12-2026-al-06-01-2027-liguria-santo-stefano-d-aveto-ge-leggi-tutto-2026-12-05"
     },
@@ -50,7 +50,7 @@
       "descrizione": "Sabato 5 dicembre 2026,a partire dalle ore 15, il Natale arriva ad Andora: un appuntamento speciale che scalda il cuore e dà ufficialmente il via alle feste! Nella suggestiva Piazzetta Santa Rita per un pomeriggio ricco di magia, insieme agli amici della Protezione Civile di Andora e gli amici dell’ASD.Programma– Accensione del presepe a cura del Comitato Santa Rita– Giochi sportivi organizzati da Andora Up 360– Arrivo di Babbo Natale, scortato dagli amici della Protezione Civile– Foto, sorrisi e atmosfera natalizia per grandi e piccini!",
       "url": "https://www.mangiareinliguria.it/eventi-sagre-liguri/sagre-eventi-in-liguria",
       "immagine": "",
-      "stato": "futuro",
+      "stato": "in corso",
       "fonte": "mangiareinliguria",
       "id": "aspettando-il-natale-ad-andora-babbo-natale-2026-12-05"
     },
@@ -64,7 +64,7 @@
       "descrizione": "Sabato 5 dicembre 2026, Cipressa festeggia il Natale con un pomeriggio di giochi, animazione e sorprese dedicato ai bambini e alle loro famiglie: la manifestazione “Grandi folli per piccoli folletti”, è un appuntamento all’insegna del divertimento nella suggestiva cornice del borgo della Riviera dei Fiori.Il programmaSabato 5 dicembre, a partire dalle ore 14.30, Piazza Martini si animerà con giochi in legno, gonfiabili, laboratori creativi e tante attività dedicate ai più piccoli, tra cui la caccia al cappello del folletto e la possibilità di scrivere la letterina a Babbo Natale. A concludere il pomeriggio di festa saranno l’arrivo di Babbo Natale e una golosa merenda da condividere insieme. In caso di pioggia verranno comunicate eventuali variazioni del programma.",
       "url": "https://www.mangiareinliguria.it/eventi-sagre-liguri/sagre-eventi-in-liguria",
       "immagine": "",
-      "stato": "futuro",
+      "stato": "in corso",
       "fonte": "mangiareinliguria",
       "id": "grandi-folli-per-piccoli-folletti-natale-a-cipressa-2026-babbo-natale-2026-12-05"
     },
@@ -173,7 +173,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-12-13",
       "data_fine": "2026-12-13",
-      "descrizione": "La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari",
+      "descrizione": "La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Reg",
       "url": "https://www.eventiesagre.it/Eventi_Fiere/21188170_La+Fiera+Di+San+Damaso+A+Santo+Stefano+D+aveto.html",
       "immagine": "",
       "stato": "futuro",
