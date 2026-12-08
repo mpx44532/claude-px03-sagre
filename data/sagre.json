@@ -1,6 +1,6 @@
 {
   "meta": {
-    "scraped_at": "2026-12-07T11:05:37Z",
+    "scraped_at": "2026-12-08T12:54:19Z",
     "total": 20,
     "sources": [
       "scraper.sources.eventiesagre",
@@ -19,7 +19,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-01-01",
       "data_fine": "2026-01-01",
-      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari",
+      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21150970_Eventi+E+Sagre+Regione+Liguria.html",
       "immagine": "",
       "stato": "passato",
@@ -33,7 +33,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-12-05",
       "data_fine": "2026-12-05",
-      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al",
+      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divis",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21195575_Natale+A+Santo.html",
       "immagine": "",
       "stato": "passato",
@@ -120,7 +120,7 @@
       "descrizione": "Dal 5 al 7 dicembre 2026, Pane e Olio, la tradizionale Festa dell’olio nuovo a Sestri Levante, è la manifestazione che fa dell’olio d’oliva cultura e promozione, tra convegni, mostre, enogastronomia e show cooking.Pane e Olio a Sestri Levante 2026Saranno tre giornate dedicate ai sapori autentici e alla cultura dell’olio d’oliva extravergine. La manifestazione sarà una vera e propria mostra mercato al Convento dell’Annunziata: degustazioni, laboratori per bambini e adulti, la tradizionale asta del pesce fresco e ancora numerosi showcooking arricchirano la manifestazione! L’ingresso e le attività sono tutte a partecipazione gratuita. Per il programma completoCLICCA QUI",
       "url": "https://www.sestri-levante.net/wp-content/uploads/2025/11/Pieghevole-pane-Olio-_low.pdf",
       "immagine": "",
-      "stato": "in corso",
+      "stato": "passato",
       "fonte": "mangiareinliguria",
       "id": "pane-e-olio-a-sestri-levante-sestri-levante-2026-12-07"
     },
@@ -134,7 +134,7 @@
       "descrizione": "Il Natale 2026 a Calizzano prende il via nel fine settimana del6 e 7 dicembre 2026con iniziative organizzate dalla Pro Loco Calizzano e dalle associazioni locali.Domenica 6 dicembre 2026Natale a Calizzano, dalle 10:00 alle 18, in Piazza Vittorio Veneto e centro storico, mercatini di prodotti tipici e artigianato, casetta di Babbo Natale, laboratori per bambini, canti di Natale, trucca bimbi e caccia al tesoro.Lunedì 7 dicembre 2026Oh Oh Oh… Che festa! Pomeriggio e serata insieme con piatti della tradizione e atmosfera natalizia.",
       "url": "https://www.mangiareinliguria.it/eventi-sagre-liguri/sagre-eventi-in-liguria",
       "immagine": "",
-      "stato": "in corso",
+      "stato": "passato",
       "fonte": "mangiareinliguria",
       "id": "natale-a-calizzano-calizzano-2026-12-07"
     },
@@ -148,7 +148,7 @@
       "descrizione": "Dall’8 dicembre 2026ore 17.30, l’accensione del bellissimo presepe di Manarola nel cuore delle Cinque Terre: per un mese, verrà illuminato lo spettacolare presepe dei record che si potrà ammirare nel suo splendore.Una gita in treno e al tramontoIl consiglio è di arrivare nel paese dopo il tramonto. Prima di raggiungere il piazzale da cui si vedono le cento e cento statue illuminate, non perdetevi il paese di Manarola, che resta uno dei luoghi più belli e più amati della Liguria. Il presepe è aperto fino al termine di gennaio. Il modo migliore per raggiungere il paese delle Cinque Terre resta il treno, che permette di evitare lunghe code e faticose ricerche di parcheggi spesso inesistenti.",
       "url": "https://www.mangiareinliguria.it/eventi-sagre-liguri/sagre-eventi-in-liguria",
       "immagine": "",
-      "stato": "futuro",
+      "stato": "in corso",
       "fonte": "mangiareinliguria",
       "id": "il-presepe-di-manarola-manarola-2026-12-08"
     },
@@ -173,7 +173,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-12-13",
       "data_fine": "2026-12-13",
-      "descrizione": "La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed.",
+      "descrizione": "La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Reg",
       "url": "https://www.eventiesagre.it/Eventi_Fiere/21188170_La+Fiera+Di+San+Damaso+A+Santo+Stefano+D+aveto.html",
       "immagine": "",
       "stato": "futuro",
