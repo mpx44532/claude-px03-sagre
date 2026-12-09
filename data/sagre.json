@@ -1,6 +1,6 @@
 {
   "meta": {
-    "scraped_at": "2026-12-08T12:54:19Z",
+    "scraped_at": "2026-12-09T14:24:04Z",
     "total": 20,
     "sources": [
       "scraper.sources.eventiesagre",
@@ -19,7 +19,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-01-01",
       "data_fine": "2026-01-01",
-      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi",
+      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21150970_Eventi+E+Sagre+Regione+Liguria.html",
       "immagine": "",
       "stato": "passato",
@@ -33,7 +33,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-12-05",
       "data_fine": "2026-12-05",
-      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divis",
+      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21195575_Natale+A+Santo.html",
       "immagine": "",
       "stato": "passato",
@@ -148,7 +148,7 @@
       "descrizione": "Dall’8 dicembre 2026ore 17.30, l’accensione del bellissimo presepe di Manarola nel cuore delle Cinque Terre: per un mese, verrà illuminato lo spettacolare presepe dei record che si potrà ammirare nel suo splendore.Una gita in treno e al tramontoIl consiglio è di arrivare nel paese dopo il tramonto. Prima di raggiungere il piazzale da cui si vedono le cento e cento statue illuminate, non perdetevi il paese di Manarola, che resta uno dei luoghi più belli e più amati della Liguria. Il presepe è aperto fino al termine di gennaio. Il modo migliore per raggiungere il paese delle Cinque Terre resta il treno, che permette di evitare lunghe code e faticose ricerche di parcheggi spesso inesistenti.",
       "url": "https://www.mangiareinliguria.it/eventi-sagre-liguri/sagre-eventi-in-liguria",
       "immagine": "",
-      "stato": "in corso",
+      "stato": "passato",
       "fonte": "mangiareinliguria",
       "id": "il-presepe-di-manarola-manarola-2026-12-08"
     },
@@ -173,7 +173,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-12-13",
       "data_fine": "2026-12-13",
-      "descrizione": "La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Reg",
+      "descrizione": "La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed.",
       "url": "https://www.eventiesagre.it/Eventi_Fiere/21188170_La+Fiera+Di+San+Damaso+A+Santo+Stefano+D+aveto.html",
       "immagine": "",
       "stato": "futuro",
