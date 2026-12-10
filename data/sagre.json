@@ -1,7 +1,7 @@
 {
   "meta": {
-    "scraped_at": "2026-12-09T14:24:04Z",
-    "total": 20,
+    "scraped_at": "2026-12-10T16:29:08Z",
+    "total": 30,
     "sources": [
       "scraper.sources.eventiesagre",
       "scraper.sources.lamialiguria",
@@ -25,6 +25,34 @@
       "stato": "passato",
       "fonte": "eventiesagre",
       "id": "eventi-e-sagre-regione-liguria-eventi-vari-eventi-regionali-in-liguria-divisi-per-mese-dal-01-01-2026-al-31-12-2026-ligu-2026-01-01"
+    },
+    {
+      "nome": "Il Mercatino di San Nicola",
+      "comune": "San Nicola",
+      "provincia": "GE",
+      "regione": "Liguria",
+      "data_inizio": "2026-11-28",
+      "data_fine": "2026-12-23",
+      "descrizione": "GE 🏺 🥖 Il Mercatino di San Nicola piazza piccapietra, genova 28/11/2026 - 23/12/2026 Per Natale, torna il Mercatino di San Nicola a Genova. Mercatino natalizio con stand, artigianato e prodotti tipici, a sostegno della Fondazione Gigi Ghirotti Genova. Scopri di più",
+      "url": "http://www.sagre.liguria.it/event/10843",
+      "immagine": "",
+      "stato": "in corso",
+      "fonte": "sagreliguria",
+      "id": "il-mercatino-di-san-nicola-san-nicola-2026-11-28"
+    },
+    {
+      "nome": "28/11/2026 - 23/12/2026",
+      "comune": "",
+      "provincia": "",
+      "regione": "Liguria",
+      "data_inizio": "2026-11-28",
+      "data_fine": "2026-12-23",
+      "descrizione": "28/11/2026 - 23/12/2026",
+      "url": "http://www.sagre.liguria.it/",
+      "immagine": "",
+      "stato": "in corso",
+      "fonte": "sagreliguria",
+      "id": "28-11-2026-23-12-2026-2026-11-28"
     },
     {
       "nome": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto",
@@ -67,6 +95,62 @@
       "stato": "passato",
       "fonte": "mangiareinliguria",
       "id": "grandi-folli-per-piccoli-folletti-natale-a-cipressa-2026-babbo-natale-2026-12-05"
+    },
+    {
+      "nome": "Mercatini di Natale - Arte e Sapori",
+      "comune": "Natale",
+      "provincia": "GE",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-05",
+      "data_fine": "2026-12-20",
+      "descrizione": "GE 🏺 🥖 Mercatini di Natale - Arte e Sapori via albino badinelli, 17, santo stefano d'aveto 05/12/2026 - 20/12/2026 Mercatini di Natale con artigianato, prodotti tipici e idee regalo, aperti dalle 10:00 alle 18:00. Sono previsti laboratori per bambini, e tutte le domeniche e l'8 dicembre dalle 15:00",
+      "url": "http://www.sagre.liguria.it/event/10844",
+      "immagine": "",
+      "stato": "in corso",
+      "fonte": "sagreliguria",
+      "id": "mercatini-di-natale-arte-e-sapori-natale-2026-12-05"
+    },
+    {
+      "nome": "05/12/2026 - 20/12/2026",
+      "comune": "",
+      "provincia": "",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-05",
+      "data_fine": "2026-12-20",
+      "descrizione": "05/12/2026 - 20/12/2026",
+      "url": "http://www.sagre.liguria.it/",
+      "immagine": "",
+      "stato": "in corso",
+      "fonte": "sagreliguria",
+      "id": "05-12-2026-20-12-2026-2026-12-05"
+    },
+    {
+      "nome": "Santa Claus Village",
+      "comune": "Babbo Natale",
+      "provincia": "GE",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-05",
+      "data_fine": "2027-01-06",
+      "descrizione": "GE Santa Claus Village giardini a mare, santa margherita ligure 05/12/2026 - 06/01/2027 Villaggio di Babbo Natale con mercatini, decorazioni natalizie e attrazioni per famiglie nei Giardini a mare. Scopri di più",
+      "url": "http://www.sagre.liguria.it/event/10845",
+      "immagine": "",
+      "stato": "in corso",
+      "fonte": "sagreliguria",
+      "id": "santa-claus-village-babbo-natale-2026-12-05"
+    },
+    {
+      "nome": "05/12/2026 - 06/01/2027",
+      "comune": "",
+      "provincia": "",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-05",
+      "data_fine": "2027-01-06",
+      "descrizione": "05/12/2026 - 06/01/2027",
+      "url": "http://www.sagre.liguria.it/",
+      "immagine": "",
+      "stato": "in corso",
+      "fonte": "sagreliguria",
+      "id": "05-12-2026-06-01-2027-2026-12-05"
     },
     {
       "nome": "Salta nella località di tuo interesse:",
@@ -153,6 +237,34 @@
       "id": "il-presepe-di-manarola-manarola-2026-12-08"
     },
     {
+      "nome": "Castagnata di Natale",
+      "comune": "Natale",
+      "provincia": "GE",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-12",
+      "data_fine": "2026-12-13",
+      "descrizione": "GE Castagnata di Natale rossiglione 12/12/2026 - 13/12/2026 Castagnata di Natale a cura della Pro Loco di Rossiglione, a partire dalle ore 14:30. In concomitanza con i Mercatini di Natale nei giorni 12-13 dicembre presso l'Ex-Ferriera, Area Expo. Scopri di più",
+      "url": "http://www.sagre.liguria.it/event/10846",
+      "immagine": "",
+      "stato": "futuro",
+      "fonte": "sagreliguria",
+      "id": "castagnata-di-natale-natale-2026-12-12"
+    },
+    {
+      "nome": "12/12/2026 - 13/12/2026",
+      "comune": "",
+      "provincia": "",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-12",
+      "data_fine": "2026-12-13",
+      "descrizione": "12/12/2026 - 13/12/2026",
+      "url": "http://www.sagre.liguria.it/",
+      "immagine": "",
+      "stato": "futuro",
+      "fonte": "sagreliguria",
+      "id": "12-12-2026-13-12-2026-2026-12-12"
+    },
+    {
       "nome": "12/12/2026 - 12/12/2026",
       "comune": "",
       "provincia": "",
@@ -193,6 +305,34 @@
       "stato": "futuro",
       "fonte": "mangiareinliguria",
       "id": "spantegai-in-ti-caruggi-anche-per-natale-a-borgomaro-borgomaro-2026-12-13"
+    },
+    {
+      "nome": "Neirone Mercatino di Santa Lucia",
+      "comune": "Santa Lucia",
+      "provincia": "GE",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-13",
+      "data_fine": "2026-12-13",
+      "descrizione": "GE 🍴 🥩 🎉 🎈 🏺 🥖 Neirone Mercatino di Santa Lucia neirone 13/12/2026 Mercatino con prodotti alimentari artigianali e hobbistica dalle 10 alle 18. Pranzo in locale riscaldato alle 12 con menu a base di polenta al sugo di costine, polenta ai formaggi, trippa, salsicce, svizzere, tomini e castagnaccio. N",
+      "url": "http://www.sagre.liguria.it/event/10842",
+      "immagine": "",
+      "stato": "futuro",
+      "fonte": "sagreliguria",
+      "id": "neirone-mercatino-di-santa-lucia-santa-lucia-2026-12-13"
+    },
+    {
+      "nome": "13/12/2026",
+      "comune": "",
+      "provincia": "",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-13",
+      "data_fine": "2026-12-13",
+      "descrizione": "13/12/2026",
+      "url": "http://www.sagre.liguria.it/",
+      "immagine": "",
+      "stato": "futuro",
+      "fonte": "sagreliguria",
+      "id": "13-12-2026-2026-12-13"
     },
     {
       "nome": "Natale a San Colombano Certenoli: sapori, tradizioni e magia del Natale",
