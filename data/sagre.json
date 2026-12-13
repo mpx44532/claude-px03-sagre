@@ -1,7 +1,7 @@
 {
   "meta": {
-    "scraped_at": "2026-12-12T16:37:26Z",
-    "total": 30,
+    "scraped_at": "2026-12-13T15:39:51Z",
+    "total": 29,
     "sources": [
       "scraper.sources.eventiesagre",
       "scraper.sources.lamialiguria",
@@ -19,7 +19,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-01-01",
       "data_fine": "2026-01-01",
-      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi",
+      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Ev",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21150970_Eventi+E+Sagre+Regione+Liguria.html",
       "immagine": "",
       "stato": "passato",
@@ -61,7 +61,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-12-05",
       "data_fine": "2026-12-05",
-      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/202",
+      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21195575_Natale+A+Santo.html",
       "immagine": "",
       "stato": "passato",
@@ -265,30 +265,16 @@
       "id": "12-12-2026-13-12-2026-2026-12-12"
     },
     {
-      "nome": "12/12/2026 - 12/12/2026",
-      "comune": "",
-      "provincia": "",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-12",
-      "data_fine": "2026-12-12",
-      "descrizione": "12/12/2026 - 12/12/2026",
-      "url": "http://www.sagre.liguria.it/",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "12-12-2026-12-12-2026-2026-12-12"
-    },
-    {
       "nome": "La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (G",
       "comune": "",
       "provincia": "GE",
       "regione": "Liguria",
       "data_inizio": "2026-12-13",
       "data_fine": "2026-12-13",
-      "descrizione": "La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari",
+      "descrizione": "La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Eventi",
       "url": "https://www.eventiesagre.it/Eventi_Fiere/21188170_La+Fiera+Di+San+Damaso+A+Santo+Stefano+D+aveto.html",
       "immagine": "",
-      "stato": "futuro",
+      "stato": "in corso",
       "fonte": "eventiesagre",
       "id": "la-fiera-di-san-damaso-a-santo-stefano-d-aveto-eventi-fiere-edizione-2026-il-13-12-2026-liguria-santo-stefano-d-aveto-g-2026-12-13"
     },
@@ -302,7 +288,7 @@
       "descrizione": "Una giornata di festa dedicata alle tradizioni, ai sapori e alla magia del Natale tra i suggestivi caruggi di Borgomaro con “Spantegai in ti caruggi… anche per Natale” a Borgomaro, il13 dicembre 2026.In programmaMercatini, mostre, eventi, musica, cultura e tanto intrattenimento per grandi e piccini per un’atmosfera natalizia tutta ligure in giro (spantenegai) per i vicoli del borgo. E per i più golosi? Durante tutta la manifestazione sarà possibile assaporare le specialità preparate dall’Associazione “U Castellu”: Pizza all’Andrea e pan fritu, frittelle, polenta con salsiccia,  cioccolata e vin brûlé.",
       "url": "https://www.mangiareinliguria.it/eventi-sagre-liguri/sagre-eventi-in-liguria",
       "immagine": "",
-      "stato": "futuro",
+      "stato": "in corso",
       "fonte": "mangiareinliguria",
       "id": "spantegai-in-ti-caruggi-anche-per-natale-a-borgomaro-borgomaro-2026-12-13"
     },
@@ -316,7 +302,7 @@
       "descrizione": "GE 🍴 🥩 🎉 🎈 🏺 🥖 Neirone Mercatino di Santa Lucia neirone 13/12/2026 Mercatino con prodotti alimentari artigianali e hobbistica dalle 10 alle 18. Pranzo in locale riscaldato alle 12 con menu a base di polenta al sugo di costine, polenta ai formaggi, trippa, salsicce, svizzere, tomini e castagnaccio. N",
       "url": "http://www.sagre.liguria.it/event/10842",
       "immagine": "",
-      "stato": "futuro",
+      "stato": "in corso",
       "fonte": "sagreliguria",
       "id": "neirone-mercatino-di-santa-lucia-santa-lucia-2026-12-13"
     },
@@ -330,7 +316,7 @@
       "descrizione": "13/12/2026",
       "url": "http://www.sagre.liguria.it/",
       "immagine": "",
-      "stato": "futuro",
+      "stato": "in corso",
       "fonte": "sagreliguria",
       "id": "13-12-2026-2026-12-13"
     },
