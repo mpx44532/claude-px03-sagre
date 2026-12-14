@@ -1,7 +1,7 @@
 {
   "meta": {
-    "scraped_at": "2026-12-13T15:39:51Z",
-    "total": 29,
+    "scraped_at": "2026-12-14T16:57:52Z",
+    "total": 25,
     "sources": [
       "scraper.sources.eventiesagre",
       "scraper.sources.lamialiguria",
@@ -19,7 +19,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-01-01",
       "data_fine": "2026-01-01",
-      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Ev",
+      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21150970_Eventi+E+Sagre+Regione+Liguria.html",
       "immagine": "",
       "stato": "passato",
@@ -61,7 +61,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-12-05",
       "data_fine": "2026-12-05",
-      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il",
+      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divis",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21195575_Natale+A+Santo.html",
       "immagine": "",
       "stato": "passato",
@@ -237,48 +237,6 @@
       "id": "il-presepe-di-manarola-manarola-2026-12-08"
     },
     {
-      "nome": "Castagnata di Natale",
-      "comune": "Natale",
-      "provincia": "GE",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-12",
-      "data_fine": "2026-12-13",
-      "descrizione": "GE Castagnata di Natale rossiglione 12/12/2026 - 13/12/2026 Castagnata di Natale a cura della Pro Loco di Rossiglione, a partire dalle ore 14:30. In concomitanza con i Mercatini di Natale nei giorni 12-13 dicembre presso l'Ex-Ferriera, Area Expo. Scopri di più",
-      "url": "http://www.sagre.liguria.it/event/10846",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "castagnata-di-natale-natale-2026-12-12"
-    },
-    {
-      "nome": "12/12/2026 - 13/12/2026",
-      "comune": "",
-      "provincia": "",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-12",
-      "data_fine": "2026-12-13",
-      "descrizione": "12/12/2026 - 13/12/2026",
-      "url": "http://www.sagre.liguria.it/",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "12-12-2026-13-12-2026-2026-12-12"
-    },
-    {
-      "nome": "La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (G",
-      "comune": "",
-      "provincia": "GE",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-13",
-      "data_fine": "2026-12-13",
-      "descrizione": "La Fiera Di San Damaso A Santo Stefano D'aveto Eventi Fiere Edizione 2026 Il 13/12/2026 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto La Fiera Di San Damaso A Santo Stefano D'aveto Eventi",
-      "url": "https://www.eventiesagre.it/Eventi_Fiere/21188170_La+Fiera+Di+San+Damaso+A+Santo+Stefano+D+aveto.html",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "eventiesagre",
-      "id": "la-fiera-di-san-damaso-a-santo-stefano-d-aveto-eventi-fiere-edizione-2026-il-13-12-2026-liguria-santo-stefano-d-aveto-g-2026-12-13"
-    },
-    {
       "nome": "Spantegai in ti caruggi… anche per Natale a Borgomaro",
       "comune": "Borgomaro",
       "provincia": "IM",
@@ -288,37 +246,9 @@
       "descrizione": "Una giornata di festa dedicata alle tradizioni, ai sapori e alla magia del Natale tra i suggestivi caruggi di Borgomaro con “Spantegai in ti caruggi… anche per Natale” a Borgomaro, il13 dicembre 2026.In programmaMercatini, mostre, eventi, musica, cultura e tanto intrattenimento per grandi e piccini per un’atmosfera natalizia tutta ligure in giro (spantenegai) per i vicoli del borgo. E per i più golosi? Durante tutta la manifestazione sarà possibile assaporare le specialità preparate dall’Associazione “U Castellu”: Pizza all’Andrea e pan fritu, frittelle, polenta con salsiccia,  cioccolata e vin brûlé.",
       "url": "https://www.mangiareinliguria.it/eventi-sagre-liguri/sagre-eventi-in-liguria",
       "immagine": "",
-      "stato": "in corso",
+      "stato": "passato",
       "fonte": "mangiareinliguria",
       "id": "spantegai-in-ti-caruggi-anche-per-natale-a-borgomaro-borgomaro-2026-12-13"
-    },
-    {
-      "nome": "Neirone Mercatino di Santa Lucia",
-      "comune": "Santa Lucia",
-      "provincia": "GE",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-13",
-      "data_fine": "2026-12-13",
-      "descrizione": "GE 🍴 🥩 🎉 🎈 🏺 🥖 Neirone Mercatino di Santa Lucia neirone 13/12/2026 Mercatino con prodotti alimentari artigianali e hobbistica dalle 10 alle 18. Pranzo in locale riscaldato alle 12 con menu a base di polenta al sugo di costine, polenta ai formaggi, trippa, salsicce, svizzere, tomini e castagnaccio. N",
-      "url": "http://www.sagre.liguria.it/event/10842",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "neirone-mercatino-di-santa-lucia-santa-lucia-2026-12-13"
-    },
-    {
-      "nome": "13/12/2026",
-      "comune": "",
-      "provincia": "",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-13",
-      "data_fine": "2026-12-13",
-      "descrizione": "13/12/2026",
-      "url": "http://www.sagre.liguria.it/",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "13-12-2026-2026-12-13"
     },
     {
       "nome": "Natale a San Colombano Certenoli: sapori, tradizioni e magia del Natale",
@@ -361,6 +291,20 @@
       "stato": "futuro",
       "fonte": "mangiareinliguria",
       "id": "babbo-natale-fara-rotta-sul-tigullio-nataletra-letterine-2026-12-20"
+    },
+    {
+      "nome": "20/12/2026 - 20/12/2026",
+      "comune": "",
+      "provincia": "",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-20",
+      "data_fine": "2026-12-20",
+      "descrizione": "20/12/2026 - 20/12/2026",
+      "url": "http://www.sagre.liguria.it/",
+      "immagine": "",
+      "stato": "futuro",
+      "fonte": "sagreliguria",
+      "id": "20-12-2026-20-12-2026-2026-12-20"
     },
     {
       "nome": "A Lerici il Magico Mondo di Babbo Natale",
