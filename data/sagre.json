@@ -1,7 +1,7 @@
 {
   "meta": {
-    "scraped_at": "2026-12-16T13:14:33Z",
-    "total": 25,
+    "scraped_at": "2026-12-17T08:08:14Z",
+    "total": 27,
     "sources": [
       "scraper.sources.eventiesagre",
       "scraper.sources.lamialiguria",
@@ -19,7 +19,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-01-01",
       "data_fine": "2026-01-01",
-      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi",
+      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21150970_Eventi+E+Sagre+Regione+Liguria.html",
       "immagine": "",
       "stato": "passato",
@@ -61,7 +61,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-12-05",
       "data_fine": "2026-12-05",
-      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divis",
+      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/202",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21195575_Natale+A+Santo.html",
       "immagine": "",
       "stato": "passato",
@@ -333,6 +333,34 @@
       "stato": "futuro",
       "fonte": "mangiareinliguria",
       "id": "presepe-vivente-a-loano-loano-tornera-il-presepe-vivente-2026-12-24"
+    },
+    {
+      "nome": "Natale subacqueo di Tellaro",
+      "comune": "Tellaro",
+      "provincia": "SP",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-24",
+      "data_fine": "2026-12-24",
+      "descrizione": "SP Natale subacqueo di Tellaro tellaro, lerici (sp) 24/12/2026 Subacquei portano dal mare la statua del Bambin Gesù, accompagnata attraverso i carugi fino alla chiesa per la Messa, con lumini sulla scogliera e fuochi d'artificio. Scopri di più",
+      "url": "http://www.sagre.liguria.it/event/10852",
+      "immagine": "",
+      "stato": "futuro",
+      "fonte": "sagreliguria",
+      "id": "natale-subacqueo-di-tellaro-tellaro-2026-12-24"
+    },
+    {
+      "nome": "24/12/2026",
+      "comune": "",
+      "provincia": "",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-24",
+      "data_fine": "2026-12-24",
+      "descrizione": "24/12/2026",
+      "url": "http://www.sagre.liguria.it/",
+      "immagine": "",
+      "stato": "futuro",
+      "fonte": "sagreliguria",
+      "id": "24-12-2026-2026-12-24"
     },
     {
       "nome": "Sanremo si illumina per il Natale con le Christmas Vibes",
