@@ -1,7 +1,7 @@
 {
   "meta": {
-    "scraped_at": "2026-12-17T08:08:14Z",
-    "total": 27,
+    "scraped_at": "2026-12-18T07:50:54Z",
+    "total": 31,
     "sources": [
       "scraper.sources.eventiesagre",
       "scraper.sources.lamialiguria",
@@ -153,6 +153,34 @@
       "id": "05-12-2026-06-01-2027-2026-12-05"
     },
     {
+      "nome": "Santa is coming to Santa!",
+      "comune": "Santa Margherita",
+      "provincia": "GE",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-05",
+      "data_fine": "2027-01-06",
+      "descrizione": "GE Santa is coming to Santa! santa margherita ligure 05/12/2026 - 06/01/2027 Eventi natalizi a Santa Margherita Ligure: 29° accensione dell'albero di natale, Santa's Christmas Parade, Il grande elfo incontra i bambini, Befana's Day e Santa Claus Village. Scopri di più",
+      "url": "http://www.sagre.liguria.it/event/10854",
+      "immagine": "",
+      "stato": "in corso",
+      "fonte": "sagreliguria",
+      "id": "santa-is-coming-to-santa-santa-margherita-2026-12-05"
+    },
+    {
+      "nome": "Natale 2026 a Campo Ligure",
+      "comune": "Campo Ligure",
+      "provincia": "GE",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-05",
+      "data_fine": "2027-01-06",
+      "descrizione": "GE Natale 2026 a Campo Ligure campo ligure 05/12/2026 - 06/01/2027 Ricco programma di eventi natalizi a Campo Ligure che include Festa del Volontariato, laboratori per bambini, incontri con autori e presentazioni di libri, inaugurazione del Presepe Meccanizzato, merende in piazza, accensione dell'al",
+      "url": "http://www.sagre.liguria.it/event/10860",
+      "immagine": "",
+      "stato": "in corso",
+      "fonte": "sagreliguria",
+      "id": "natale-2026-a-campo-ligure-campo-ligure-2026-12-05"
+    },
+    {
       "nome": "Salta nella località di tuo interesse:",
       "comune": "Imperia",
       "provincia": "",
@@ -277,6 +305,34 @@
       "stato": "futuro",
       "fonte": "mangiareinliguria",
       "id": "agrialbero-parte-il-natale-di-campo-ligure-natale-luminoso-2026-12-19"
+    },
+    {
+      "nome": "Mercatino di Natale a Rocchetta Cairo 2026",
+      "comune": "Natale",
+      "provincia": "SV",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-19",
+      "data_fine": "2026-12-19",
+      "descrizione": "SV Mercatino di Natale a Rocchetta Cairo 2026 cairo montenotte (sv) 19/12/2026 Mercatino di Natale a cura di AVIS Rocchetta Cairo con ingresso gratuito. Scopri di più",
+      "url": "http://www.sagre.liguria.it/event/10856",
+      "immagine": "",
+      "stato": "futuro",
+      "fonte": "sagreliguria",
+      "id": "mercatino-di-natale-a-rocchetta-cairo-2026-natale-2026-12-19"
+    },
+    {
+      "nome": "19/12/2026",
+      "comune": "",
+      "provincia": "",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-19",
+      "data_fine": "2026-12-19",
+      "descrizione": "19/12/2026",
+      "url": "http://www.sagre.liguria.it/",
+      "immagine": "",
+      "stato": "futuro",
+      "fonte": "sagreliguria",
+      "id": "19-12-2026-2026-12-19"
     },
     {
       "nome": "Babbo Natale farà rotta sul Tigullio",
