@@ -1,7 +1,7 @@
 {
   "meta": {
-    "scraped_at": "2026-12-20T07:41:58Z",
-    "total": 25,
+    "scraped_at": "2026-12-21T08:31:05Z",
+    "total": 23,
     "sources": [
       "scraper.sources.eventiesagre",
       "scraper.sources.lamialiguria",
@@ -19,7 +19,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-01-01",
       "data_fine": "2026-01-01",
-      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi",
+      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21150970_Eventi+E+Sagre+Regione+Liguria.html",
       "immagine": "",
       "stato": "passato",
@@ -61,40 +61,12 @@
       "regione": "Liguria",
       "data_inizio": "2026-12-05",
       "data_fine": "2026-12-05",
-      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divis",
+      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/202",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21195575_Natale+A+Santo.html",
       "immagine": "",
       "stato": "passato",
       "fonte": "eventiesagre",
       "id": "natale-a-santo-eventi-vari-ed-2026-dal-05-12-2026-al-06-01-2027-liguria-santo-stefano-d-aveto-ge-leggi-tutto-2026-12-05"
-    },
-    {
-      "nome": "Mercatini di Natale - Arte e Sapori",
-      "comune": "Natale",
-      "provincia": "GE",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-05",
-      "data_fine": "2026-12-20",
-      "descrizione": "GE 🏺 🥖 Mercatini di Natale - Arte e Sapori via albino badinelli, 17, santo stefano d'aveto 05/12/2026 - 20/12/2026 Mercatini di Natale con artigianato, prodotti tipici e idee regalo, aperti dalle 10:00 alle 18:00. Sono previsti laboratori per bambini, e tutte le domeniche e l'8 dicembre dalle 15:00",
-      "url": "http://www.sagre.liguria.it/event/10844",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "mercatini-di-natale-arte-e-sapori-natale-2026-12-05"
-    },
-    {
-      "nome": "05/12/2026 - 20/12/2026",
-      "comune": "",
-      "provincia": "",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-05",
-      "data_fine": "2026-12-20",
-      "descrizione": "05/12/2026 - 20/12/2026",
-      "url": "http://www.sagre.liguria.it/",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "05-12-2026-20-12-2026-2026-12-05"
     },
     {
       "nome": "Santa Claus Village",
@@ -260,23 +232,9 @@
       "descrizione": "Quattro località, Zoagli, Rapallo, Santa Margherita Ligure, Portofino insieme per aiutare Babbo Natale a trovare la Rotta verso il Tigullio con tanti eventi per tutta la famigliadal 6 al 20 dicembre 2026Rotta di NataleTra letterine, renne e slitte, Babbo Natale è impegnatissimo si sa. Ma ora esiste un progetto per aiutarlo a non smarrirsi: si chiama “Rotta di Natale” e porterà il Natale nel Tigullio: a Zoagli, Rapallo, Santa Margherita Ligure, Portofino. Con uno speciale Passaporto di Natale, distribuito nelle quattro localitàdal 6 all’8 dicembre, le famiglie potranno partecipare alle attività e raccogliere timbri nelle diverse tappe: dalla Piazzetta di Portofino e dai laboratori di Castello Brown alla Casa dell’Elfo Gedeone a Villa Durazzo, dalla Christmas House di Rapallo alla Casa di Babbo Natale nella Torre Saracena di Zoagli. Il percorso culminerà il20 dicembrea Zoagli, dove i bambini con il passaporto completo riceveranno una pergamena ricordo e un premio finale.Le tappe della Rotta, giorno per giornoDal ritiro del Passaporto alla raccolta dei quattro timbri, fino al grande incontro con Babbo Natale! Scopri gli appuntamenti nei quattro Comuni del Tigullio e vivi una straordinaria avventura tra giochi, sorprese e magia natalizia!.6 dicembre, dalle 11:30Inaugurazione della Casa dell’Elfo GedeoneSanta Margherita Ligure · Villa DurazzoInaugurazione della Casa dell’Elfo Gedeone! Ritira il tuo Passaporto e preparati a vivere una straordinaria avventura natalizia!6 dicembre, dalle 15:00Accensione dell’albero in PiazzettaPortofino · Castello BrownRitira il tuo Passaporto e partecipa a un laboratorio speciale! La magia del Natale accende anche l’iconica Piazzetta, con l’albero illuminato e le voci del Coro Gospel!7 Dicembre, dalle 15L’avvistamento di Babbo NataleZoagli · Torre SaracenaMerenda, giochi con Gedeone e un emozionante avvistamento di Babbo Natale dalla Torre! Ritira il tuo Passaporto e vivi la magia del Natale tra i mercatini e l’accensione dell’albero in Piazza XXVII Dicembre!8 Dicembre, dalle 15Ascolta il cantastorie della Christmas HouseRapallo · Villa Devoto – Christmas HouseRitira il tuo Passaporto, lasciati incantare dal cantastorie e disegna la tua Rotta di Natale insieme ai cartoonist di Rapalloonia, in un viaggio tra fantasia e creatività!12 DicembrePedalata di NatalePortofino · PiazzettaTutti in sella per la Pedalata di Natale da Santa Margherita Ligure a Portofino! All’arrivo nella magica Piazzetta, conquista il primo timbro del tuo Passaporto!dal 12 al 19 DicembreLa Casa dell’Elfo GedeoneSanta Margherita Ligure · Villa DurazzoFai visita alla Casa dell’Elfo Gedeone, immergiti nella magia del Natale e raccogli un nuovo timbro per proseguire la tua missione!dal 12 al 19 DicembreChristmas House di PachentoRapallo · Villa devoto – Christmas HouseDai spazio alla fantasia! Disegna la tua Rotta di Natale insieme ai cartoonist di Rapalloonia e conquista il Timbro della Creatività!19 DicembreCasa di Babbo NataleZoagli · Torre SaracenaLa meta è sempre più vicina! Incontra Babbo Natale nella sua Torre, consegnagli la tua letterina e ricevi direttamente da lui l’ultimo timbro del tuo Passaporto!20 DicembreCasa di Babbo NataleZoagli · Torre SaracenaGran Finale! La missione è compiuta! Consegna il tuo Passaporto a Babbo Natale: se hai raccolto tutti i timbri, ti aspettano doni, sorprese e un ricordo speciale di questa straordinaria avventura!",
       "url": "https://www.mangiareinliguria.it/eventi-sagre-liguri/sagre-eventi-in-liguria",
       "immagine": "",
-      "stato": "in corso",
+      "stato": "passato",
       "fonte": "mangiareinliguria",
       "id": "babbo-natale-fara-rotta-sul-tigullio-nataletra-letterine-2026-12-20"
-    },
-    {
-      "nome": "20/12/2026 - 20/12/2026",
-      "comune": "",
-      "provincia": "",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-20",
-      "data_fine": "2026-12-20",
-      "descrizione": "20/12/2026 - 20/12/2026",
-      "url": "http://www.sagre.liguria.it/",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "20-12-2026-20-12-2026-2026-12-20"
     },
     {
       "nome": "A Lerici il Magico Mondo di Babbo Natale",
@@ -333,6 +291,20 @@
       "stato": "futuro",
       "fonte": "sagreliguria",
       "id": "24-12-2026-2026-12-24"
+    },
+    {
+      "nome": "27/12/2026 - 27/12/2026",
+      "comune": "",
+      "provincia": "",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-27",
+      "data_fine": "2026-12-27",
+      "descrizione": "27/12/2026 - 27/12/2026",
+      "url": "http://www.sagre.liguria.it/",
+      "immagine": "",
+      "stato": "futuro",
+      "fonte": "sagreliguria",
+      "id": "27-12-2026-27-12-2026-2026-12-27"
     },
     {
       "nome": "Sanremo si illumina per il Natale con le Christmas Vibes",
