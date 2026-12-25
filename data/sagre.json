@@ -1,7 +1,7 @@
 {
   "meta": {
-    "scraped_at": "2026-12-24T08:24:32Z",
-    "total": 29,
+    "scraped_at": "2026-12-25T08:41:17Z",
+    "total": 25,
     "sources": [
       "scraper.sources.eventiesagre",
       "scraper.sources.lamialiguria",
@@ -25,34 +25,6 @@
       "stato": "passato",
       "fonte": "eventiesagre",
       "id": "eventi-e-sagre-regione-liguria-eventi-vari-eventi-regionali-in-liguria-divisi-per-mese-dal-01-01-2026-al-31-12-2026-ligu-2026-01-01"
-    },
-    {
-      "nome": "Fiera di Natale",
-      "comune": "Natale",
-      "provincia": "GE",
-      "regione": "Liguria",
-      "data_inizio": "2026-11-28",
-      "data_fine": "2026-12-24",
-      "descrizione": "GE Fiera di Natale piazza della vittoria, genova 28/11/2026 - 24/12/2026 Fiera di Natale con bancarelle di prodotti vari, decorazioni, specialità alimentari e un’area dedicata allo street food. Scopri di più",
-      "url": "http://www.sagre.liguria.it/event/10865",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "fiera-di-natale-natale-2026-11-28"
-    },
-    {
-      "nome": "28/11/2026 - 24/12/2026",
-      "comune": "",
-      "provincia": "",
-      "regione": "Liguria",
-      "data_inizio": "2026-11-28",
-      "data_fine": "2026-12-24",
-      "descrizione": "28/11/2026 - 24/12/2026",
-      "url": "http://www.sagre.liguria.it/",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "28-11-2026-24-12-2026-2026-11-28"
     },
     {
       "nome": "Villaggio Magie di Natale",
@@ -274,7 +246,7 @@
       "descrizione": "Dal 5 al 24 dicembre 2026Lerici si trasforma in una favola natalizia per famiglie e bambini con Il Magico Mondo di Babbo Natale. Un percorso in quattro tappe, ognuna con un timbro da raccogliere. L’ultima è il corner del Castello nel Magico Mondo di Babbo Natale. Un itinerario diffuso tra piazze, vicoli sul mare e antiche mura per vivere tutta la magia delle feste, con dettagli aggiornati su Lerici Coast.PartenzaIl Villaggio degli Elfi. Largo Tarabotto.L’avventura inizia nel Villaggio degli Elfi, dove i bambini ricevono la letterina da scrivere per Babbo Natale e la mappa del percorso. Qui gli elfetti appongono il primo timbro, dando ufficialmente inizio al magico viaggio.Seconda tappaL’Ufficio Postale degli Elfi. Piazza Garibaldi. La seconda tappa è l’Ufficio Postale degli Elfi, dove la letterina sarà timbrata e pronta per essere spedita, aggiungendo il secondo timbro al percorso.Terza tappaGli Spettacoli. Calata Mazzini.Il percorso prosegue sul Calata Mazzini, nei pressi dell’ascensore che conduce al Castello. Qui i bambini possono incontrare giocolieri e artisti, che animano il tragitto con spettacoli e momenti di intrattenimento. Al termine di questa tappa viene apposto il terzo timbro.Ultima tappaAl Castello di Lerici il Magico Mondo di Babbo Natale.Nella storica cornice del Castello di Lerici, il Natale prende vita in un mondo incantato, fatto di ambientazioni suggestive, attività creative e incontri speciali. Accompagnati dalle elfette, i bambini potranno esplorare il Regno di Ghiaccio, attraversare il Bosco Incantato, imbucare la propria letterina e scoprire la casa di Mamma e Babbo Natale, fino ad arrivare all’incontro più atteso: quello con Babbo Natale in persona.Quando? 5, 6, 7, 8, 12, 13, 19, 20 e 24 dicembre 2026. Orari: dalle 10.00 alle 13.00 (ultimo accesso ore 12.30) e dalle 14.30 alle 18.30 (ultimo accesso ore 18.00). 24 dicembre dalle 10.00 alle 13.00. Maggiori info suLericicoast.it",
       "url": "https://lericicoast.it/evento/il-magico-mondo-di-babbo-natale-arriva-a-lerici/",
       "immagine": "",
-      "stato": "in corso",
+      "stato": "passato",
       "fonte": "mangiareinliguria",
       "id": "a-lerici-il-magico-mondo-di-babbo-natale-babbo-natale-2026-12-24"
     },
@@ -288,37 +260,9 @@
       "descrizione": "Giovedì 24 dicembre 2026a partire dalle 21.30, fino alla mezzanotte a Loano tornerà il Presepe vivente, rganizzato dall’associazione Vecchia Loano in collaborazione con la parrocchia di San Giovanni Battista, il Ctg e le confraternite. Il24 dicembrela ricostruzione della Natività diretta dal regista Giorgio Molteni vedrà piazza Italia trasformarsi in una scenografia a cielo aperto: le luci, le decorazioni e la cura dei dettagli creeranno un’atmosfera calda e accogliente, capace di trasportare grandi e piccini nello spirito autentico del Natale. La scena prenderà vita grazie anche all’interpretazione di cittadini e ospiti, che saranno chiamati a vestire i panni dei protagonisti del presepe: Maria, Giuseppe, i pastori, i Re Magi e gli antichi mestieri come calzolai, fabbri, panettieri, pescatori e anche angeli e angioletti. Ogni ruolo viene valorizzato per mantenere viva la memoria delle tradizioni e dei mestieri storici, ricreando fedelmente la quotidianità di un tempo. Alle 22.30 i personaggi sfileranno nei caruggetti orbi.Cercasi figurantiPer il Presepe vivente a Loano il 24 dicembre dalle 21.30 in piazza Italia arriveranno pastori, artigiani, pecorelle e tanti altri personaggi per il presepe vivente che coinvolgerà molte persone. Per l’evento gli organizzatori sono alla ricerca di “cittadini ed ospiti di buona volontà”, figuranti di tutte le età, chiamati ad interpretare (oltre ai protagonisti della Natività) anche calzolai, fabbri, panettieri, pescatori e angeli e angioletti. Vecchia Loano metterà a disposizione gli abiti, in parte realizzati dalle sarte dell’associazione e dagli studenti dell’Indirizzo Moda dell’istituto Falcone. Per informazioni contattare il numero 350.1872534 o inviare una mail a info@vecchialoano.it.",
       "url": "https://www.mangiareinliguria.it/eventi-sagre-liguri/sagre-eventi-in-liguria",
       "immagine": "",
-      "stato": "in corso",
+      "stato": "passato",
       "fonte": "mangiareinliguria",
       "id": "presepe-vivente-a-loano-loano-tornera-il-presepe-vivente-2026-12-24"
-    },
-    {
-      "nome": "Natale subacqueo di Tellaro",
-      "comune": "Tellaro",
-      "provincia": "SP",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-24",
-      "data_fine": "2026-12-24",
-      "descrizione": "SP Natale subacqueo di Tellaro tellaro, lerici (sp) 24/12/2026 Subacquei portano dal mare la statua del Bambin Gesù, accompagnata attraverso i carugi fino alla chiesa per la Messa, con lumini sulla scogliera e fuochi d'artificio. Scopri di più",
-      "url": "http://www.sagre.liguria.it/event/10852",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "natale-subacqueo-di-tellaro-tellaro-2026-12-24"
-    },
-    {
-      "nome": "24/12/2026",
-      "comune": "",
-      "provincia": "",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-24",
-      "data_fine": "2026-12-24",
-      "descrizione": "24/12/2026",
-      "url": "http://www.sagre.liguria.it/",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "24-12-2026-2026-12-24"
     },
     {
       "nome": "Natale e Santo Stefano a Castel Vittorio",
