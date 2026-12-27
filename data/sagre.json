@@ -1,7 +1,7 @@
 {
   "meta": {
-    "scraped_at": "2026-12-26T08:16:33Z",
-    "total": 25,
+    "scraped_at": "2026-12-27T08:21:39Z",
+    "total": 23,
     "sources": [
       "scraper.sources.eventiesagre",
       "scraper.sources.lamialiguria",
@@ -19,7 +19,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-01-01",
       "data_fine": "2026-01-01",
-      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi",
+      "descrizione": "Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21150970_Eventi+E+Sagre+Regione+Liguria.html",
       "immagine": "",
       "stato": "passato",
@@ -61,7 +61,7 @@
       "regione": "Liguria",
       "data_inizio": "2026-12-05",
       "data_fine": "2026-12-05",
-      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divisi Per Mese Dal 01/01/2026 Al 31/12/2026 Liguria () leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/202",
+      "descrizione": "Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Natale A Santo Eventi Vari Ed. 2026 Dal 05/12/2026 Al 06/01/2027 Liguria Santo Stefano D'aveto (GE) leggi tutto Eventi E Sagre Regione Liguria Eventi Vari Eventi Regionali In Liguria Divis",
       "url": "https://www.eventiesagre.it/Eventi_Vari/21195575_Natale+A+Santo.html",
       "immagine": "",
       "stato": "passato",
@@ -265,34 +265,6 @@
       "id": "presepe-vivente-a-loano-loano-tornera-il-presepe-vivente-2026-12-24"
     },
     {
-      "nome": "Natale e Santo Stefano a Castel Vittorio",
-      "comune": "Castel Vittorio",
-      "provincia": "IM",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-24",
-      "data_fine": "2026-12-26",
-      "descrizione": "IM Natale e Santo Stefano a Castel Vittorio castel vittorio, riviera di ponente 24/12/2026 - 26/12/2026 Eventi e festeggiamenti natalizi tra polenta, zuppe e specialità del territorio. Scopri di più",
-      "url": "http://www.sagre.liguria.it/event/10870",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "natale-e-santo-stefano-a-castel-vittorio-castel-vittorio-2026-12-24"
-    },
-    {
-      "nome": "24/12/2026 - 26/12/2026",
-      "comune": "",
-      "provincia": "",
-      "regione": "Liguria",
-      "data_inizio": "2026-12-24",
-      "data_fine": "2026-12-26",
-      "descrizione": "24/12/2026 - 26/12/2026",
-      "url": "http://www.sagre.liguria.it/",
-      "immagine": "",
-      "stato": "in corso",
-      "fonte": "sagreliguria",
-      "id": "24-12-2026-26-12-2026-2026-12-24"
-    },
-    {
       "nome": "Un Natale al Mare",
       "comune": "Riva Ligure",
       "provincia": "IM",
@@ -330,7 +302,7 @@
       "descrizione": "27/12/2026 - 27/12/2026",
       "url": "http://www.sagre.liguria.it/",
       "immagine": "",
-      "stato": "futuro",
+      "stato": "in corso",
       "fonte": "sagreliguria",
       "id": "27-12-2026-27-12-2026-2026-12-27"
     },
