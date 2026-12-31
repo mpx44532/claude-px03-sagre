@@ -1,7 +1,7 @@
 {
   "meta": {
-    "scraped_at": "2026-12-30T09:02:44Z",
-    "total": 20,
+    "scraped_at": "2026-12-31T09:00:49Z",
+    "total": 22,
     "sources": [
       "scraper.sources.eventiesagre",
       "scraper.sources.lamialiguria",
@@ -263,6 +263,34 @@
       "stato": "passato",
       "fonte": "mangiareinliguria",
       "id": "presepe-vivente-a-loano-loano-tornera-il-presepe-vivente-2026-12-24"
+    },
+    {
+      "nome": "Presepe di Sant'Agata a Imperia",
+      "comune": "Sant",
+      "provincia": "IM",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-24",
+      "data_fine": "2026-12-24",
+      "descrizione": "IM Presepe di Sant'Agata a Imperia sant'agata, imperia 24/12/2026 - 06/01/2027 Dal 24 dicembre 2026 fino al 6 gennaio 2027, il Presepe di S.Agata a Imperia, uno dei presepi più famosi del Ponente ligure, con effetti speciali e ambientazioni locali Scopri di più",
+      "url": "http://www.sagre.liguria.it/event/10876",
+      "immagine": "",
+      "stato": "passato",
+      "fonte": "sagreliguria",
+      "id": "presepe-di-sant-agata-a-imperia-sant-2026-12-24"
+    },
+    {
+      "nome": "24/12/2026 - 06/01/2027",
+      "comune": "",
+      "provincia": "",
+      "regione": "Liguria",
+      "data_inizio": "2026-12-24",
+      "data_fine": "2027-01-06",
+      "descrizione": "24/12/2026 - 06/01/2027",
+      "url": "http://www.sagre.liguria.it/",
+      "immagine": "",
+      "stato": "in corso",
+      "fonte": "sagreliguria",
+      "id": "24-12-2026-06-01-2027-2026-12-24"
     },
     {
       "nome": "Sanremo si illumina per il Natale con le Christmas Vibes",
